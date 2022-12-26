@@ -2,7 +2,7 @@
 ************************************
 **Software under testing (SUT):** 
 
-The decomposition of the list of functions is presented in a mind map: ![mind map](file:///C:/Users/asuss/Desktop/MASA%20QA/%D0%9A%D0%9E%D0%9D%D0%A2%D0%A0%D0%9E%D0%9B%D0%AC%D0%9D%D0%90%D0%AF/idemo.bspb.pdf)
+The decomposition of the list of functions is presented in a mind map: [Mind map](https://github.com/NinaShkolnik/MasaQA/wiki/Mind-map)
 ************************************
 **The list of priority functions and components that are involved in the work:**
 * Deposit and credit opening
