@@ -19,7 +19,7 @@ The decomposition of the list of functions is presented in a mind map: ![mind ma
 ************************************
 **Test Case Examples**
 
-**Е2Е, regression** [https://github.com/NinaShkolnik/MasaQA/wiki/Е2Е,-regression](e2e, regression)
+**Е2Е, regression** [Е2Е, regression](https://github.com/NinaShkolnik/MasaQA/wiki/Е2Е,-regression)
 
 **Executed test-plan**
 
