@@ -18,7 +18,8 @@ The decomposition of the list of functions is presented in a mind map: ![mind ma
 * Security and Access Control Testing
 ************************************
 **Test Case Examples**
-
-**Defects Examples**: [Bugs in Jira]
+**Е2Е, regression**
+**Executed test-plan**
+**Defects Examples**
 
 
