@@ -45,9 +45,6 @@
 ![image](https://user-images.githubusercontent.com/121238654/211793901-d9d59055-897b-43bc-a167-67d893b27018.png)
 ![image](https://user-images.githubusercontent.com/121238654/211794094-14a2356d-cfd2-415e-a90b-b473388ec1c4.png)
 
-### Opening an account & issuing a card
-![image](https://user-images.githubusercontent.com/121238654/211794278-db98d7d0-b077-4efe-8055-12b5b034e674.png)
-![image](https://user-images.githubusercontent.com/121238654/211794410-226ee570-edf1-426c-bb5c-b2741b61cf2d.png)
 
 
 
