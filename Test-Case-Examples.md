@@ -45,6 +45,10 @@
 ![image](https://user-images.githubusercontent.com/121238654/211793901-d9d59055-897b-43bc-a167-67d893b27018.png)
 ![image](https://user-images.githubusercontent.com/121238654/211794094-14a2356d-cfd2-415e-a90b-b473388ec1c4.png)
 
+### Opening an account &  issuing cash back a card
+![image](https://user-images.githubusercontent.com/121238654/211794778-90b87af5-a963-4acb-9faf-abffea43d322.png)
+![image](https://user-images.githubusercontent.com/121238654/211794888-09db4ba7-b3fb-41f3-b97a-f0a91dead30c.png)
+![image](https://user-images.githubusercontent.com/121238654/211795056-7dc4a2c5-4735-4e6b-8277-d8d7a560293f.png)
 
 
 
