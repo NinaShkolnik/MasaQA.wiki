@@ -17,7 +17,7 @@ The decomposition of the list of functions is presented in a mind map: [Mind map
 * Graphical user interface testing
 * Security and Access Control Testing
 ************************************
-**Test Case Examples**
+**Test Case Examples** [TestCase Examples](https://github.com/NinaShkolnik/MasaQA/wiki/Test-Case-Examples)
 
 **Е2Е, regression** [Е2Е, regression](https://github.com/NinaShkolnik/MasaQA/wiki/Е2Е,-regression)
 
