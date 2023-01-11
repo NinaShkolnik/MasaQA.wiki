@@ -32,3 +32,22 @@
 ![image](https://user-images.githubusercontent.com/121238654/211788313-93962e30-e663-4699-aa8e-94f652754a74.png)
 ![image](https://user-images.githubusercontent.com/121238654/211788422-b4a0c361-6c13-45a3-b3cb-ea89d0a2ac6f.png)
 
+### History of payments for November 2022
+![image](https://user-images.githubusercontent.com/121238654/211792498-47bbe8b9-eeb1-4e86-b81e-361026c10774.png)
+![image](https://user-images.githubusercontent.com/121238654/211793229-8355029d-551a-447c-b43d-c850a55970ec.png)
+
+### Editing schedule of regular payments
+![image](https://user-images.githubusercontent.com/121238654/211793445-fa5bcb95-ea94-49f1-adb2-d3f402fb543a.png)
+![image](https://user-images.githubusercontent.com/121238654/211793548-1630c20b-e0d9-4246-9e2c-da8af744263a.png)
+![image](https://user-images.githubusercontent.com/121238654/211793638-9013147f-8129-4b11-8b5c-9a822c2f6fc7.png)
+
+### Creation of transfer request 
+![image](https://user-images.githubusercontent.com/121238654/211793901-d9d59055-897b-43bc-a167-67d893b27018.png)
+![image](https://user-images.githubusercontent.com/121238654/211794094-14a2356d-cfd2-415e-a90b-b473388ec1c4.png)
+
+### Opening an account & issuing a card
+![image](https://user-images.githubusercontent.com/121238654/211794278-db98d7d0-b077-4efe-8055-12b5b034e674.png)
+![image](https://user-images.githubusercontent.com/121238654/211794410-226ee570-edf1-426c-bb5c-b2741b61cf2d.png)
+
+
+
