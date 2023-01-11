@@ -23,6 +23,6 @@ The decomposition of the list of functions is presented in a mind map: [Mind map
 
 **Executed test-plan** [Test-Plan](https://github.com/NinaShkolnik/MasaQA/wiki/Test-Plan)
 
-**Defects Examples**
+**Defects Examples** [Bugs in Jira](https://github.com/NinaShkolnik/MasaQA/wiki/Bugs-in-Jira)
 
 
