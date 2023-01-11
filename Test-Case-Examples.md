@@ -15,3 +15,15 @@
 ### An appeal to the bank
 ![image](https://user-images.githubusercontent.com/121238654/211783206-f34cf75e-647d-44d9-a3eb-1c02c6baf7ac.png)
 ![image](https://user-images.githubusercontent.com/121238654/211783318-0c42cc8a-f32e-4da4-8761-f2bc7710ff6e.png)
+
+### Editing favorite рayments and transfers
+![image](https://user-images.githubusercontent.com/121238654/211783668-0b5426fd-48b8-4a28-b2df-45908d21ffb8.png)
+![image](https://user-images.githubusercontent.com/121238654/211783824-23428e84-8fcd-4a4c-bc83-e393e1126116.png)
+
+### Additing payments to favorites
+![image](https://user-images.githubusercontent.com/121238654/211787444-cfdcb1b1-f967-4b30-8b01-714fb97673af.png)
+![image](https://user-images.githubusercontent.com/121238654/211787548-b6240692-d1aa-41e7-b1b3-573e2bc8ab1c.png)
+
+###Loyalty program yarko: Eligible transactions
+![image](https://user-images.githubusercontent.com/121238654/211787931-7c1d9f52-9f7f-4330-8dee-c735f90f9092.png)
+![image](https://user-images.githubusercontent.com/121238654/211788050-8350717c-26aa-423d-a80a-46bc4e0548b9.png)
