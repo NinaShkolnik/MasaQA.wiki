@@ -3,14 +3,14 @@
 
 
 ### Generation of a bank statement
-![image](https://user-images.githubusercontent.com/121238654/209574543-94a3ee76-186e-4631-a9c5-aa5f5138c740.png)
-![image](https://user-images.githubusercontent.com/121238654/209574595-85fcdc09-e21c-497e-bf5e-6b3e0c2027e7.png)
-![image](https://user-images.githubusercontent.com/121238654/209574695-79919f02-fb81-4835-9702-05e6030c20d3.png)
+![image](https://user-images.githubusercontent.com/121238654/211797838-b8047131-bbc2-466f-9b72-f35cc99f3fe5.png)
+![image](https://user-images.githubusercontent.com/121238654/211797913-542d228f-9c19-42f9-a3c0-66749b96c3c1.png)
+![image](https://user-images.githubusercontent.com/121238654/211797982-8a1c3714-a9a1-4186-bb7d-e9c7466ff10d.png)
 
 ### Opening a deposit
-![image](https://user-images.githubusercontent.com/121238654/211780618-25f7f57c-0149-42a0-b3c7-656472c3a48f.png)
-![image](https://user-images.githubusercontent.com/121238654/211780791-9d3fbe3b-95ef-4a9a-80b0-c92d15279bce.png)
-![image](https://user-images.githubusercontent.com/121238654/211780876-040471cf-31c2-4fc0-8f5e-9aba5202128f.png)
+![image](https://user-images.githubusercontent.com/121238654/211798081-3870d610-7981-4f67-98f4-42e340ba9b3a.png)
+![image](https://user-images.githubusercontent.com/121238654/211798162-3de8e237-381f-42d2-b2f7-ba70bf649722.png)
+![image](https://user-images.githubusercontent.com/121238654/211798240-9231be7a-de1e-4dca-b01f-1d4a81feb797.png)
 
 ### An appeal to the bank
 ![image](https://user-images.githubusercontent.com/121238654/211783206-f34cf75e-647d-44d9-a3eb-1c02c6baf7ac.png)
