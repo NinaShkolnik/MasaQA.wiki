@@ -24,7 +24,7 @@
 ![image](https://user-images.githubusercontent.com/121238654/211787444-cfdcb1b1-f967-4b30-8b01-714fb97673af.png)
 ![image](https://user-images.githubusercontent.com/121238654/211787548-b6240692-d1aa-41e7-b1b3-573e2bc8ab1c.png)
 
-###Loyalty program yarko: Eligible transactions
+### Loyalty program yarko: Eligible transactions
 ![image](https://user-images.githubusercontent.com/121238654/211787931-7c1d9f52-9f7f-4330-8dee-c735f90f9092.png)
 ![image](https://user-images.githubusercontent.com/121238654/211788050-8350717c-26aa-423d-a80a-46bc4e0548b9.png)
 
