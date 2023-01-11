@@ -27,3 +27,8 @@
 ###Loyalty program yarko: Eligible transactions
 ![image](https://user-images.githubusercontent.com/121238654/211787931-7c1d9f52-9f7f-4330-8dee-c735f90f9092.png)
 ![image](https://user-images.githubusercontent.com/121238654/211788050-8350717c-26aa-423d-a80a-46bc4e0548b9.png)
+
+### Loyalty program TRAVEL: Eligible for reward transactions
+![image](https://user-images.githubusercontent.com/121238654/211788313-93962e30-e663-4699-aa8e-94f652754a74.png)
+![image](https://user-images.githubusercontent.com/121238654/211788422-b4a0c361-6c13-45a3-b3cb-ea89d0a2ac6f.png)
+
