@@ -21,7 +21,7 @@ The decomposition of the list of functions is presented in a mind map: [Mind map
 
 **Е2Е, regression** [Е2Е, regression](https://github.com/NinaShkolnik/MasaQA/wiki/Е2Е,-regression)
 
-**Executed test-plan**
+**Executed test-plan** [Test-Plan](https://github.com/NinaShkolnik/MasaQA/wiki/Test-Plan)
 
 **Defects Examples**
 
